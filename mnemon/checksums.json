@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "42ac72db80e5c5ed6efec73b36a3186029aba7dcaa02cf8e10d5ee5e3283ce40",
+    "payload/runtime/memories.json": "adc7592e0e81c8317f83e4357afae1d7d5ec441accce68ab7bc639268a81f32f",
     "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "payload/runtime/MEMORY.md": "933cb05d9084c4f15707db520859085ce9a675005a5c77bc97867523861f11bb",
-    "payload/documents/index.json": "5a9c84f05f5a7f104b91f439dd021e5bed809bbb0fb802ce0eb11784b1fc552d",
+    "payload/runtime/MEMORY.md": "62c8ab228c3ea2b4f12b5ca28cc9595ec8e63605f46f30ac57af8bd03612125b",
+    "payload/documents/index.json": "77540f421ff14b06fe27e091b43739bf4efd88adbdc56b2be94e8dd23e7c5427",
     "payload/documents/active/document-09d3e37f.md": "0a7e5460b04f8e3b27bc2c9bc40045396aeccea0a8724a22d3f9e1be507b92c2",
     "payload/documents/active/codebuddy-sse-84028075.md": "cf285a37f772090a6b77fe20db3756d986f6731f7dc45abaffdc636b343663bc",
     "payload/documents/active/miora-codebuddy-0fc2dea3.md": "6649eca017f6c1f704885ab9770cd3554819a9dfa1384872eaf453f10ef3f63b",
@@ -18,7 +18,15 @@
     "payload/documents/active/gpt-cc-switch-4-5-ca92adc8.md": "ca131cc9c4a328dc28d4d5fbcccedc65dbcb4d2dd1f046f17e2bd022cf65fbdc",
     "payload/documents/active/gpt-3f259eba.md": "322bb20775b6f9107c3bd4f3b2b44b62eeec1022677ab6b3694dea0f50ba0a80",
     "payload/documents/active/500-2a403fa2.md": "c198953a843650ca81abf3fcd6fdcfde5bc2a75feb9b6ef1d376de3ca4335312",
-    "payload/data/.dsh-memory-bodies.json": "62e00e3f0776639ab0a558c5d17b5b72a7d4dece0a8cce785be1d6bff10c8b24",
-    "payload/data/default/mnemon.db": "e186335392ac5c68b10177f8c94371305e634b627c17b178942a7208895b55ca"
+    "payload/documents/active/miora-2026-11-18-ce49f28f.md": "a1352b5632e573a5f9db407b68643716f78a235af2bfc42692d9ee59e3f3ce18",
+    "payload/documents/active/miora-2026-11-18-dbc0af92.md": "38b47193b953ef45671df58da5f43836459c0c3e61f73df63a9f4663f342f4ed",
+    "payload/documents/active/document-e58449fa.md": "fe3dff3d90703b9ee6ec9314ecaaa981ddbd21c3c63da634c14a2b6f7c4bacff",
+    "payload/documents/active/tdid-not-ready-lane-js-cdn-603aaf81.md": "cff9a141691b9425ead01d47805b0122c9a74a938c351f4f105bb98cadac05e5",
+    "payload/documents/active/document-2d3cefdc.md": "e20191b088594f00d00489b1b32c6d21e953d6fb6a8a5d5390a8b61a91fd56fd",
+    "payload/documents/active/miora-fb82cf5e.md": "6be3f26aa3a35039c0f274ce7f06a50802d63cd5fcd336d4928337d6925ea70a",
+    "payload/documents/active/347-0-miora-2026-11-20-21-531b14a2.md": "7ded746bfa39e802e4fe18a91bf69fd186a7e263705a6b37e09281809ea2e28a",
+    "payload/documents/active/miora-347-2026-11-21-74d48798.md": "48a6637104faca97cc6721ad2e20784ada31c7be3f34248016c6918331389205",
+    "payload/data/.dsh-memory-bodies.json": "3d0e58388bab8017a8c2e5f68b4b6255d8ef41846d2b4db6c39e1fdbb1fb09f8",
+    "payload/data/default/mnemon.db": "9101b114e361dc156d2364b9eec3439e7857c16b7045da18c2c2537902978763"
   }
 }

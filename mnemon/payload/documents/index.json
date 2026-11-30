@@ -22,7 +22,7 @@
       ],
       "createdAt": "2026-11-14T03:27:21.362Z",
       "updatedAt": "2026-11-14T03:27:21.362Z",
-      "lastAccessedAt": "2026-11-16T17:36:08.230Z",
+      "lastAccessedAt": "2026-11-18T10:55:30.575Z",
       "revision": 1,
       "contentHash": "3de635f147b41f101af94ffdfc9d8e577073fa0f9cac8a8f98ab39553f772ad5",
       "sizeBytes": 7807,
@@ -74,7 +74,7 @@
       ],
       "createdAt": "2026-11-16T07:47:30.922Z",
       "updatedAt": "2026-11-16T07:47:30.922Z",
-      "lastAccessedAt": "2026-11-16T17:36:08.230Z",
+      "lastAccessedAt": "2026-11-18T11:17:24.530Z",
       "revision": 1,
       "contentHash": "af273db1a324db45d0f7207fdecf826ec0e6b948d56b8c749ea568bd7732a10d",
       "sizeBytes": 7574,
@@ -124,7 +124,7 @@
       ],
       "createdAt": "2026-11-16T08:28:50.384Z",
       "updatedAt": "2026-11-16T08:28:50.384Z",
-      "lastAccessedAt": "2026-11-16T17:36:08.230Z",
+      "lastAccessedAt": "2026-11-18T15:49:20.391Z",
       "revision": 1,
       "contentHash": "6048a1911fdbd5dc235fb4e3cab87a39d3d8713b4236a4f3f1d251754f76c02e",
       "sizeBytes": 6538,
@@ -179,7 +179,7 @@
       ],
       "createdAt": "2026-11-16T09:38:23.960Z",
       "updatedAt": "2026-11-16T09:38:23.960Z",
-      "lastAccessedAt": "2026-11-16T20:43:11.897Z",
+      "lastAccessedAt": "2026-11-18T09:47:43.069Z",
       "revision": 1,
       "contentHash": "cba2e6f7af01ae526b5067f355a4eca25deb79e1cb7dc50522fddb69ad15f651",
       "sizeBytes": 6527,
@@ -255,7 +255,7 @@
       ],
       "createdAt": "2026-11-16T16:36:00.129Z",
       "updatedAt": "2026-11-16T16:36:00.129Z",
-      "lastAccessedAt": "2026-11-16T20:43:11.897Z",
+      "lastAccessedAt": "2026-11-22T04:46:58.653Z",
       "revision": 1,
       "contentHash": "a7d9affc3b354dd41f088724dec777113529aeaef140bd720ff7b63df326510c",
       "sizeBytes": 10062,
@@ -291,7 +291,7 @@
       ],
       "createdAt": "2026-11-16T20:44:40.017Z",
       "updatedAt": "2026-11-16T20:44:40.017Z",
-      "lastAccessedAt": "2026-11-17T00:54:32.634Z",
+      "lastAccessedAt": "2026-11-22T04:46:58.653Z",
       "revision": 1,
       "contentHash": "11b34e3597ab64d661eb24233ce2b3335f94c84726d2900921de35947207ee71",
       "sizeBytes": 9389,
@@ -318,7 +318,7 @@
       ],
       "createdAt": "2026-11-17T00:56:58.860Z",
       "updatedAt": "2026-11-17T00:56:58.860Z",
-      "lastAccessedAt": "2026-11-17T00:56:58.860Z",
+      "lastAccessedAt": "2026-11-22T04:46:58.653Z",
       "revision": 1,
       "contentHash": "a367ba576ea3cfb0424f9074d5be5f81f3c5cf4faebb776bca5d2b2f4edc1d93",
       "sizeBytes": 8846,
@@ -343,10 +343,188 @@
       ],
       "createdAt": "2026-11-17T03:05:58.259Z",
       "updatedAt": "2026-11-17T03:05:58.259Z",
-      "lastAccessedAt": "2026-11-17T03:05:58.259Z",
+      "lastAccessedAt": "2026-11-21T02:38:33.727Z",
       "revision": 1,
       "contentHash": "eadce0552ec9dc7ec9ddaa423ed845cfe3a1c716bed3c0000bf4f0a30a2baa67",
       "sizeBytes": 5022,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ce49f28f-b332-4e2a-85e8-f993f84785e6",
+      "title": "协议注册工具交付与关键修正（miora 邮箱注册 2026-11-18）",
+      "description": "纯协议注册工具的交付清单、设计依据（粘性出口/TTL 后缀/失败分流/单实例锁）、被实验否证的子代理结论与验证证据。",
+      "status": "active",
+      "filename": "miora-2026-11-18-ce49f28f.md",
+      "relativePath": "documents/active/miora-2026-11-18-ce49f28f.md",
+      "sourcePaths": [
+        "tmp/app/app.mjs",
+        "tmp/lane-proxy.mjs",
+        "tmp/app/config.json",
+        "tmp/app/README.txt"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a74f8224-4a32-40d8-b766-d1c720c5482e"
+      ],
+      "createdAt": "2026-11-18T08:07:47.135Z",
+      "updatedAt": "2026-11-18T08:07:47.135Z",
+      "lastAccessedAt": "2026-11-21T03:50:00.150Z",
+      "revision": 1,
+      "contentHash": "bdb5af023eee91738707151b2782aceddce8e014934c8f3768091ba373401eff",
+      "sizeBytes": 5691,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dbc0af92-3576-488c-8f4a-b0405b575118",
+      "title": "注册循环的静默卡死、保活与单实例锁（miora 批量注册 2026-11-18）",
+      "description": "浏览器路径批量注册循环的静默卡死根因（代理全挂烧卡密）、系统级保活（MioraLoopGuard 计划任务）、双实例与锁静默失效的排查与验证方法，附额度核查的时序陷阱。",
+      "status": "active",
+      "filename": "miora-2026-11-18-dbc0af92.md",
+      "relativePath": "documents/active/miora-2026-11-18-dbc0af92.md",
+      "sourcePaths": [
+        "tmp/_proto-loop.mjs",
+        "tmp/_lane-proxy.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-61e5018c-7292-4ae1-8e5e-d14d7f056889"
+      ],
+      "createdAt": "2026-11-18T08:39:59.120Z",
+      "updatedAt": "2026-11-18T08:39:59.120Z",
+      "lastAccessedAt": "2026-11-21T03:50:00.150Z",
+      "revision": 1,
+      "contentHash": "e3c57328e8e23ed227a0aacd1a2ad48d790c45034d46867759bdea7384a15999",
+      "sizeBytes": 7068,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e58449fa-d1c8-4816-81f5-8b052612ceaa",
+      "title": "第五批协议账号补池停止交接：鉴权分流与调试清理证据",
+      "description": "记录2026-11-18第五批232/254入池后的停止边界、状态口凭据误用、无完整动作回执的只读核对及9229监听关闭证据；不授权恢复操作。",
+      "status": "active",
+      "filename": "document-e58449fa.md",
+      "relativePath": "documents/active/document-e58449fa.md",
+      "sourcePaths": [
+        "research/pool-protocol254-r5-20261118-1607/RESULT.md",
+        ".cache/pool-r5-finish45-20261118-1630/preflight_remote.py",
+        ".cache/pool-protocol254-r5-20261118-1607/server_import.py",
+        ".cache/pool-r5-all-pending-20261118/pending_import_remote.py"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-7058d2d8-b91d-48fb-91bb-96bf5c27d7b1"
+      ],
+      "createdAt": "2026-11-18T08:56:07.291Z",
+      "updatedAt": "2026-11-18T08:56:07.291Z",
+      "lastAccessedAt": "2026-11-18T15:49:20.391Z",
+      "revision": 1,
+      "contentHash": "22e4fa3f5411da8e7631bf311c8eb449287696e16fe956853f33c033e3c6496e",
+      "sizeBytes": 6643,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "603aaf81-81a1-485a-9e53-e091f50e79b2",
+      "title": "tdid_not_ready 排障：lane 代理白名单漏放行主 JS CDN 域",
+      "description": "记录 _TDID 为 undefined 的已验证根因（lane 白名单缺 static.d.gtimg.com）、单路 45 秒就绪证据、跨会话共用文件干扰与回退状态，含复核顺序。",
+      "status": "active",
+      "filename": "tdid-not-ready-lane-js-cdn-603aaf81.md",
+      "relativePath": "documents/active/tdid-not-ready-lane-js-cdn-603aaf81.md",
+      "sourcePaths": [
+        "tmp/_lane-proxy.mjs",
+        "tmp/_proto-loop.mjs",
+        "loop-out.log"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-cfedea7b-ebbb-4e20-ba9f-a28b360b3a4a"
+      ],
+      "createdAt": "2026-11-18T09:48:01.425Z",
+      "updatedAt": "2026-11-18T09:48:01.425Z",
+      "lastAccessedAt": "2026-11-18T10:55:30.575Z",
+      "revision": 1,
+      "contentHash": "cf6434b160644e1d91d9686811660e2c3cf4e9828e23e4f6bf68be7fa780b012",
+      "sizeBytes": 4912,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2d3cefdc-24db-4e7e-9ca5-66965b2192cd",
+      "title": "失效卡密售后包：微软接口取证与定时刷新流程",
+      "description": "失效卡密必须用微软 token 接口 invalid_grant 取证、4 段原文格式打包、按缓存+快照持续定时刷新；含计划任务排障与「注册失败≠卡密失效」口径。",
+      "status": "active",
+      "filename": "document-2d3cefdc.md",
+      "relativePath": "documents/active/document-2d3cefdc.md",
+      "sourcePaths": [
+        "tmp/proto-failed.txt",
+        "tmp/_proto-loop.mjs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-baee12ca-c473-4ce7-ba1a-03ebfbee9722"
+      ],
+      "createdAt": "2026-11-18T10:55:53.271Z",
+      "updatedAt": "2026-11-18T10:55:53.271Z",
+      "lastAccessedAt": "2026-11-18T11:49:09.869Z",
+      "revision": 1,
+      "contentHash": "a71db05b66e217ece1f53a7ae55b695e479b53093ad3fe33ac871862db45ab95",
+      "sizeBytes": 3507,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fb82cf5e-9ca1-4c78-b819-5b5611980587",
+      "title": "Miora 入池脚本统计响应截断：完整有界读取与验收证据",
+      "description": "记录第九批预检因16000000字节上限截断HTTP200统计JSON的根因、三阶段64MiB读取修复及原准入验收通过的限定证据。",
+      "status": "active",
+      "filename": "miora-fb82cf5e.md",
+      "relativePath": "documents/active/miora-fb82cf5e.md",
+      "sourcePaths": [
+        ".cache/pool-protocol120-r9-20261118-2340/preflight_remote.py",
+        ".cache/pool-protocol120-r9-20261118-2340/preflight_response_probe.py",
+        ".cache/pool-protocol120-r9-20261118-2340/server_import.py",
+        ".cache/pool-protocol120-r9-20261118-2340/verify_remote.py",
+        ".cache/pool-protocol120-r9-20261118-2340/result.json"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-c4f7f714-d08e-45e6-bab0-e80f7685d926"
+      ],
+      "createdAt": "2026-11-18T15:51:03.201Z",
+      "updatedAt": "2026-11-18T15:51:03.201Z",
+      "lastAccessedAt": "2026-11-21T02:56:36.583Z",
+      "revision": 1,
+      "contentHash": "33f0621e7f24f3512da11173294d13342eab91185d3e198378a08fbe0fc4d70b",
+      "sizeBytes": 5698,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "531b14a2-a6bd-47f2-bd36-810a85975a59",
+      "title": "347 个「注册成功但额度为 0」账号的归因（miora 2026-11-20/21）",
+      "description": "同批注册账号中约 27% 服务端未发 250 积分：证据、被证伪的假设（时间窗/地区/端口）、以及「先算同批次混合度」的方法论教训。",
+      "status": "active",
+      "filename": "347-0-miora-2026-11-20-21-531b14a2.md",
+      "relativePath": "documents/active/347-0-miora-2026-11-20-21-531b14a2.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-7bd3255b-5218-4ed7-9410-dc38a1e37238"
+      ],
+      "createdAt": "2026-11-21T02:38:56.947Z",
+      "updatedAt": "2026-11-21T02:38:56.947Z",
+      "lastAccessedAt": "2026-11-21T03:50:00.150Z",
+      "revision": 1,
+      "contentHash": "7e23750bb9b8f0528fc5cac1e7078283ab727450460db1d94c94cb0320601d58",
+      "sizeBytes": 4947,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "74d48798-c6e6-4904-93ad-8a568edbf3c6",
+      "title": "「重注册救额度」实测否证：miora 347 个零额度账号（2026-11-21）",
+      "description": "30 号实测 + 347 全量核查证明：用原卡密重注册不会新建账号（createdAt 返回首注册时间），0/28 拿到额度；346 个为 total=0/used=0「从没发过」而非「用完」。含 reg-proto.mjs 的 RELOGIN=1 坑。",
+      "status": "active",
+      "filename": "miora-347-2026-11-21-74d48798.md",
+      "relativePath": "documents/active/miora-347-2026-11-21-74d48798.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-f039db34-5f1e-49cc-9f9c-dbca03f24bce"
+      ],
+      "createdAt": "2026-11-21T02:57:16.675Z",
+      "updatedAt": "2026-11-21T02:57:16.675Z",
+      "lastAccessedAt": "2026-11-21T03:50:00.150Z",
+      "revision": 1,
+      "contentHash": "1388df3ae73947385ccb039f9f4bd6b08b1ff3346916d7b847c9769cd978be09",
+      "sizeBytes": 5171,
       "memoryBodyIds": []
     }
   ]
