@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "adc7592e0e81c8317f83e4357afae1d7d5ec441accce68ab7bc639268a81f32f",
     "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "payload/runtime/MEMORY.md": "62c8ab228c3ea2b4f12b5ca28cc9595ec8e63605f46f30ac57af8bd03612125b",
-    "payload/documents/index.json": "77540f421ff14b06fe27e091b43739bf4efd88adbdc56b2be94e8dd23e7c5427",
+    "payload/documents/index.json": "d6a276e12c4bbac5a9ef0d55cda3e33d007197800f64eecfc650ecf6f83d6a40",
     "payload/documents/active/document-09d3e37f.md": "0a7e5460b04f8e3b27bc2c9bc40045396aeccea0a8724a22d3f9e1be507b92c2",
     "payload/documents/active/codebuddy-sse-84028075.md": "cf285a37f772090a6b77fe20db3756d986f6731f7dc45abaffdc636b343663bc",
     "payload/documents/active/miora-codebuddy-0fc2dea3.md": "6649eca017f6c1f704885ab9770cd3554819a9dfa1384872eaf453f10ef3f63b",
@@ -26,6 +26,7 @@
     "payload/documents/active/miora-fb82cf5e.md": "6be3f26aa3a35039c0f274ce7f06a50802d63cd5fcd336d4928337d6925ea70a",
     "payload/documents/active/347-0-miora-2026-11-20-21-531b14a2.md": "7ded746bfa39e802e4fe18a91bf69fd186a7e263705a6b37e09281809ea2e28a",
     "payload/documents/active/miora-347-2026-11-21-74d48798.md": "48a6637104faca97cc6721ad2e20784ada31c7be3f34248016c6918331389205",
+    "payload/documents/active/2026-12-06-6bcf1090.md": "9dfc01288970b90ce8c7237fd1b602acf17a6d9286421ff2a6d84da9f3099e67",
     "payload/data/.dsh-memory-bodies.json": "3d0e58388bab8017a8c2e5f68b4b6255d8ef41846d2b4db6c39e1fdbb1fb09f8",
     "payload/data/default/mnemon.db": "9101b114e361dc156d2364b9eec3439e7857c16b7045da18c2c2537902978763"
   }

@@ -179,7 +179,7 @@
       ],
       "createdAt": "2026-11-16T09:38:23.960Z",
       "updatedAt": "2026-11-16T09:38:23.960Z",
-      "lastAccessedAt": "2026-11-18T09:47:43.069Z",
+      "lastAccessedAt": "2026-12-06T04:25:04.023Z",
       "revision": 1,
       "contentHash": "cba2e6f7af01ae526b5067f355a4eca25deb79e1cb7dc50522fddb69ad15f651",
       "sizeBytes": 6527,
@@ -525,6 +525,29 @@
       "revision": 1,
       "contentHash": "1388df3ae73947385ccb039f9f4bd6b08b1ff3346916d7b847c9769cd978be09",
       "sizeBytes": 5171,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6bcf1090-88d1-4fd0-a97b-c3760e84008b",
+      "title": "2026-12-06 全号池凭据续期调查与分批执行边界",
+      "description": "保存只读调查的号池快照、邮箱OTP阻塞原因、共享身份同步风险及续签小样与验收方案；调查完成不等于续期完成。",
+      "status": "active",
+      "filename": "2026-12-06-6bcf1090.md",
+      "relativePath": "documents/active/2026-12-06-6bcf1090.md",
+      "sourcePaths": [
+        "research/pool-renewal-20261206/现状与全量续期方案.md",
+        "research/pool-renewal-20261206/mechanisms.md",
+        ".cache/pool-renewal-20261206/runtime-health.json"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-51bd83e2-d501-475c-a539-9a42dafbbb4e"
+      ],
+      "createdAt": "2026-12-06T04:26:43.103Z",
+      "updatedAt": "2026-12-06T04:26:43.103Z",
+      "lastAccessedAt": "2026-12-06T04:26:43.103Z",
+      "revision": 1,
+      "contentHash": "c12d18717a4ccda138510a1166c9ff262b0bb56c407033f601932ef374a45556",
+      "sizeBytes": 6058,
       "memoryBodyIds": []
     }
   ]
